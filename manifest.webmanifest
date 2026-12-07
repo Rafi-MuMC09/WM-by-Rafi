@@ -4,11 +4,11 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#0f2b3d",
-  "theme_color": "#0f2b3d",
+  "background_color": "#000000",
+  "theme_color": "#000000",
   "icons": [
     {
-      "src": "Wardmastery.png",
+      "src": "Wardmastery.png?v=2",
       "sizes": "3840x3840",
       "type": "image/png",
       "purpose": "any"
